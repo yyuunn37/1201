@@ -54,9 +54,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 1.5
+      - .4
       - 
       - "\u54ED\u5973.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5206\u57161"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -70,9 +78,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 1.5
+      - .55
       - 
       - "\u6012\u5973.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5206\u57162"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -86,9 +102,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 1.5
+      - .55
       - 
       - "\u6012\u7537.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5206\u57163"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -102,15 +126,23 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 1.5
+      - .5
       - 
       - "\u7121\u7537.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5206\u57164"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Character
     type: 1
-    textLength: 238
+    textLength: 272
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3c98611147505514db185de4c8815dac, type: 3}
   - rows:

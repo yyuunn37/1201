@@ -60,7 +60,7 @@ MonoBehaviour:
       debugIndex: 3
       strings:
       - Character
-      - "\u6C88\u77E5\u590F_\u6012"
+      - "\u6C88\u77E5\u590F_\u54ED"
       - 
       - "\u53F3\u908A"
       - 
@@ -97,7 +97,7 @@ MonoBehaviour:
       debugIndex: 6
       strings:
       - Character
-      - "\u6C88\u77E5\u590F_\u6012"
+      - "\u6C88\u77E5\u590F_\u54ED"
       - 
       - "\u53F3\u908A"
       - 
@@ -127,7 +127,7 @@ MonoBehaviour:
       debugIndex: 8
       strings:
       - Character
-      - "\u6C88\u77E5\u590F_\u6012"
+      - "\u6C88\u77E5\u590F_\u54ED"
       - 
       - "\u53F3\u908A"
       - 
@@ -165,7 +165,7 @@ MonoBehaviour:
       debugIndex: 11
       strings:
       - Character
-      - "\u6C88\u77E5\u590F_\u6012"
+      - "\u6C88\u77E5\u590F_\u54ED"
       - 
       - "\u5DE6\u908A"
       - 
@@ -254,7 +254,7 @@ MonoBehaviour:
     - rowIndex: 17
       debugIndex: 17
       strings:
-      - 
+      - Character
       - 
       - 
       - 
@@ -269,7 +269,7 @@ MonoBehaviour:
     - rowIndex: 18
       debugIndex: 18
       strings:
-      - 
+      - Character
       - 
       - 
       - 
@@ -284,7 +284,7 @@ MonoBehaviour:
     - rowIndex: 19
       debugIndex: 19
       strings:
-      - 
+      - Character
       - 
       - 
       - 
@@ -299,7 +299,7 @@ MonoBehaviour:
     - rowIndex: 20
       debugIndex: 20
       strings:
-      - 
+      - Character
       - 
       - 
       - 
@@ -314,7 +314,7 @@ MonoBehaviour:
     - rowIndex: 21
       debugIndex: 21
       strings:
-      - 
+      - Character
       - 
       - 
       - 
@@ -329,7 +329,7 @@ MonoBehaviour:
     - rowIndex: 22
       debugIndex: 22
       strings:
-      - 
+      - Character
       - 
       - 
       - 
@@ -344,7 +344,7 @@ MonoBehaviour:
     - rowIndex: 23
       debugIndex: 23
       strings:
-      - 
+      - Character
       - 
       - 
       - 
@@ -356,9 +356,609 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 24
+      debugIndex: 25
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9580\u5462\uFF1F\u525B\u525B\u660E\u660E\u5C31\u662F\u5F9E\u9019\u88E1\u9032\u4F86\u7684\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 25
+      debugIndex: 26
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u73FE\u5728\u9084\u4E0D\u80FD\u96E2\u958B\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 26
+      debugIndex: 27
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u662F\u4F60\u505A\u7684\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 27
+      debugIndex: 28
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u53EA\u662F\u60F3\u548C\u4F60\u804A\u804A\u5929\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 28
+      debugIndex: 29
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u5011\u4E4B\u9593\u6C92\u6709\u4EC0\u9EBC\u597D\u804A\u7684\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 29
+      debugIndex: 30
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u78BA\u5B9A\u55CE\uFF1F\u90A3\u5929\u665A\u4E0A\uFF0C\u4F60\u4E5F\u662F\u9019\u6A23\u8DDF\u6211\u8AAA\u7684\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 30
+      debugIndex: 31
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u54EA\u5929\u665A\u4E0A\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 31
+      debugIndex: 32
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5341\u5E74\u524D\uFF0C\u5730\u4E0B\u5BA4\u7684\u90A3\u500B\u665A\u4E0A\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 32
+      debugIndex: 33
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u4E0D\u60F3\u518D\u807D\u4E86\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 33
+      debugIndex: 34
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u4E0D\u662F\u8AAA\u8981\u5E36\u6211\u56DE\u5BB6\u55CE\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 34
+      debugIndex: 35
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u771F\u7684\u4E0D\u8A18\u5F97\u4E86\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 35
+      debugIndex: 36
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6C92\u95DC\u4FC2\uFF0C\u6211\u53EF\u4EE5\u6162\u6162\u5E6B\u4F60\u60F3\u8D77\u4F86\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 36
+      debugIndex: 37
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9ED1\u677F\u4E0A\u7684\u5B57\u662F\u4EC0\u9EBC\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 37
+      debugIndex: 38
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u770B\u5230\u4E86\u55CE\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 38
+      debugIndex: 39
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0A\u9762\u5BEB\u8457\u6211\u7684\u540D\u5B57\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 39
+      debugIndex: 40
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0D\u53EA\u6709\u4F60\u7684\u540D\u5B57\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 40
+      debugIndex: 41
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0B\u9762\u90A3\u53E5\u8A71\u662F\u4EC0\u9EBC\u610F\u601D\uFF1F\u300C\u5147\u624B\u5DF2\u7D93\u56DE\u4F86\u4E86\u300D\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 41
+      debugIndex: 42
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u89BA\u5F97\u5147\u624B\u662F\u8AB0\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 42
+      debugIndex: 43
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9019\u662F\u5728\u6697\u793A\u6211\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 43
+      debugIndex: 44
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0D\uFF0C\u6211\u662F\u5728\u63D0\u9192\u4F60\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 44
+      debugIndex: 46
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9019\u628A\u9470\u5319\u600E\u9EBC\u6703\u5728\u6211\u7684\u53E3\u888B\u88E1\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 45
+      debugIndex: 47
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u56E0\u70BA\u5B83\u672C\u4F86\u5C31\u662F\u4F60\u7684\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 46
+      debugIndex: 48
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5730\u4E0B\u5BA4\u88E1\u5230\u5E95\u6709\u4EC0\u9EBC\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 47
+      debugIndex: 49
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u771F\u7684\u60F3\u77E5\u9053\u55CE\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 48
+      debugIndex: 50
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u4F86\u9019\u88E1\u5C31\u662F\u70BA\u4E86\u627E\u7B54\u6848\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 49
+      debugIndex: 51
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u90A3\u4F60\u5148\u544A\u8A34\u6211\uFF0C\u7576\u5E74\u4F60\u70BA\u4EC0\u9EBC\u6C92\u6709\u6551\u6211\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 50
+      debugIndex: 52
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u2026\u2026\u6211\u6C92\u6709\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 51
+      debugIndex: 53
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u8AAA\u904E\u6703\u56DE\u4F86\u7684\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 52
+      debugIndex: 54
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u7576\u6642\u53EA\u662F\u53BB\u627E\u8001\u5E2B\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 53
+      debugIndex: 55
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u53EF\u662F\u4F60\u518D\u4E5F\u6C92\u6709\u56DE\u4F86\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 54
+      debugIndex: 56
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0D\u5C0D\uFF0C\u6211\u8A18\u5F97\u6709\u4EBA\u62C9\u4F4F\u4E86\u6211\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 55
+      debugIndex: 57
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6C92\u6709\u4EBA\u62C9\u4F4F\u4F60\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 56
+      debugIndex: 58
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u8A18\u5F97\u706B\u5149\uFF0C\u8A18\u5F97\u8B66\u5831\u8072\uFF0C\u9084\u6709\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 57
+      debugIndex: 59
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9084\u6709\u4EC0\u9EBC\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 58
+      debugIndex: 60
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9084\u6709\u4F60\u5728\u54ED\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 59
+      debugIndex: 61
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u90A3\u4F60\u70BA\u4EC0\u9EBC\u8981\u95DC\u4E0A\u90A3\u6247\u9580\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 60
+      debugIndex: 62
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u6C92\u6709\u95DC\u9580\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 61
+      debugIndex: 63
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9580\u662F\u5F9E\u5916\u9762\u9396\u4E0A\u7684\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 62
+      debugIndex: 64
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0D\u53EF\u80FD\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 63
+      debugIndex: 65
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9396\u4F4F\u6211\u7684\u4EBA\uFF0C\u5C31\u662F\u4F60\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Start
     type: 1
-    textLength: 472
+    textLength: 1300
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3c98611147505514db185de4c8815dac, type: 3}
     entityIndexTbl: 
@@ -402,9 +1002,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 1.5
+      - .4
       - 
       - "\u54ED\u5973.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5206\u57161"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -418,9 +1026,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 1.5
+      - .55
       - 
       - "\u6012\u5973.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5206\u57162"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -434,9 +1050,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 1.5
+      - .55
       - 
       - "\u6012\u7537.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5206\u57163"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -450,15 +1074,23 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 1.5
+      - .5
       - 
       - "\u7121\u7537.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5206\u57164"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Character
     type: 1
-    textLength: 238
+    textLength: 272
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3c98611147505514db185de4c8815dac, type: 3}
   - rows:
@@ -915,7 +1547,7 @@ MonoBehaviour:
       debugIndex: 3
       strings:
       - Character
-      - "\u6C88\u77E5\u590F_\u6012"
+      - "\u6C88\u77E5\u590F_\u54ED"
       - 
       - "\u53F3\u908A"
       - 
@@ -952,7 +1584,7 @@ MonoBehaviour:
       debugIndex: 6
       strings:
       - Character
-      - "\u6C88\u77E5\u590F_\u6012"
+      - "\u6C88\u77E5\u590F_\u54ED"
       - 
       - "\u53F3\u908A"
       - 
@@ -982,7 +1614,7 @@ MonoBehaviour:
       debugIndex: 8
       strings:
       - Character
-      - "\u6C88\u77E5\u590F_\u6012"
+      - "\u6C88\u77E5\u590F_\u54ED"
       - 
       - "\u53F3\u908A"
       - 
@@ -1020,7 +1652,7 @@ MonoBehaviour:
       debugIndex: 11
       strings:
       - Character
-      - "\u6C88\u77E5\u590F_\u6012"
+      - "\u6C88\u77E5\u590F_\u54ED"
       - 
       - "\u5DE6\u908A"
       - 
@@ -1109,7 +1741,7 @@ MonoBehaviour:
     - rowIndex: 17
       debugIndex: 17
       strings:
-      - 
+      - Character
       - 
       - 
       - 
@@ -1124,7 +1756,7 @@ MonoBehaviour:
     - rowIndex: 18
       debugIndex: 18
       strings:
-      - 
+      - Character
       - 
       - 
       - 
@@ -1139,7 +1771,7 @@ MonoBehaviour:
     - rowIndex: 19
       debugIndex: 19
       strings:
-      - 
+      - Character
       - 
       - 
       - 
@@ -1154,7 +1786,7 @@ MonoBehaviour:
     - rowIndex: 20
       debugIndex: 20
       strings:
-      - 
+      - Character
       - 
       - 
       - 
@@ -1169,7 +1801,7 @@ MonoBehaviour:
     - rowIndex: 21
       debugIndex: 21
       strings:
-      - 
+      - Character
       - 
       - 
       - 
@@ -1184,7 +1816,7 @@ MonoBehaviour:
     - rowIndex: 22
       debugIndex: 22
       strings:
-      - 
+      - Character
       - 
       - 
       - 
@@ -1199,7 +1831,7 @@ MonoBehaviour:
     - rowIndex: 23
       debugIndex: 23
       strings:
-      - 
+      - Character
       - 
       - 
       - 
@@ -1211,8 +1843,620 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 24
+      debugIndex: 24
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 25
+      debugIndex: 25
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9580\u5462\uFF1F\u525B\u525B\u660E\u660E\u5C31\u662F\u5F9E\u9019\u88E1\u9032\u4F86\u7684\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 26
+      debugIndex: 26
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u73FE\u5728\u9084\u4E0D\u80FD\u96E2\u958B\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 27
+      debugIndex: 27
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u662F\u4F60\u505A\u7684\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 28
+      debugIndex: 28
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u53EA\u662F\u60F3\u548C\u4F60\u804A\u804A\u5929\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 29
+      debugIndex: 29
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u5011\u4E4B\u9593\u6C92\u6709\u4EC0\u9EBC\u597D\u804A\u7684\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 30
+      debugIndex: 30
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u78BA\u5B9A\u55CE\uFF1F\u90A3\u5929\u665A\u4E0A\uFF0C\u4F60\u4E5F\u662F\u9019\u6A23\u8DDF\u6211\u8AAA\u7684\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 31
+      debugIndex: 31
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u54EA\u5929\u665A\u4E0A\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 32
+      debugIndex: 32
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5341\u5E74\u524D\uFF0C\u5730\u4E0B\u5BA4\u7684\u90A3\u500B\u665A\u4E0A\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 33
+      debugIndex: 33
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u4E0D\u60F3\u518D\u807D\u4E86\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 34
+      debugIndex: 34
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u4E0D\u662F\u8AAA\u8981\u5E36\u6211\u56DE\u5BB6\u55CE\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 35
+      debugIndex: 35
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u771F\u7684\u4E0D\u8A18\u5F97\u4E86\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 36
+      debugIndex: 36
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6C92\u95DC\u4FC2\uFF0C\u6211\u53EF\u4EE5\u6162\u6162\u5E6B\u4F60\u60F3\u8D77\u4F86\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 37
+      debugIndex: 37
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9ED1\u677F\u4E0A\u7684\u5B57\u662F\u4EC0\u9EBC\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 38
+      debugIndex: 38
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u770B\u5230\u4E86\u55CE\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 39
+      debugIndex: 39
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0A\u9762\u5BEB\u8457\u6211\u7684\u540D\u5B57\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 40
+      debugIndex: 40
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0D\u53EA\u6709\u4F60\u7684\u540D\u5B57\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 41
+      debugIndex: 41
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0B\u9762\u90A3\u53E5\u8A71\u662F\u4EC0\u9EBC\u610F\u601D\uFF1F\u300C\u5147\u624B\u5DF2\u7D93\u56DE\u4F86\u4E86\u300D\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 42
+      debugIndex: 42
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u89BA\u5F97\u5147\u624B\u662F\u8AB0\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 43
+      debugIndex: 43
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9019\u662F\u5728\u6697\u793A\u6211\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 44
+      debugIndex: 44
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0D\uFF0C\u6211\u662F\u5728\u63D0\u9192\u4F60\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 45
+      debugIndex: 45
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 46
+      debugIndex: 46
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9019\u628A\u9470\u5319\u600E\u9EBC\u6703\u5728\u6211\u7684\u53E3\u888B\u88E1\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 47
+      debugIndex: 47
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u56E0\u70BA\u5B83\u672C\u4F86\u5C31\u662F\u4F60\u7684\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 48
+      debugIndex: 48
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5730\u4E0B\u5BA4\u88E1\u5230\u5E95\u6709\u4EC0\u9EBC\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 49
+      debugIndex: 49
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u771F\u7684\u60F3\u77E5\u9053\u55CE\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 50
+      debugIndex: 50
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u4F86\u9019\u88E1\u5C31\u662F\u70BA\u4E86\u627E\u7B54\u6848\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 51
+      debugIndex: 51
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u90A3\u4F60\u5148\u544A\u8A34\u6211\uFF0C\u7576\u5E74\u4F60\u70BA\u4EC0\u9EBC\u6C92\u6709\u6551\u6211\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 52
+      debugIndex: 52
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u2026\u2026\u6211\u6C92\u6709\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 53
+      debugIndex: 53
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u8AAA\u904E\u6703\u56DE\u4F86\u7684\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 54
+      debugIndex: 54
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u7576\u6642\u53EA\u662F\u53BB\u627E\u8001\u5E2B\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 55
+      debugIndex: 55
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u53EF\u662F\u4F60\u518D\u4E5F\u6C92\u6709\u56DE\u4F86\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 56
+      debugIndex: 56
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0D\u5C0D\uFF0C\u6211\u8A18\u5F97\u6709\u4EBA\u62C9\u4F4F\u4E86\u6211\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 57
+      debugIndex: 57
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6C92\u6709\u4EBA\u62C9\u4F4F\u4F60\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 58
+      debugIndex: 58
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u8A18\u5F97\u706B\u5149\uFF0C\u8A18\u5F97\u8B66\u5831\u8072\uFF0C\u9084\u6709\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 59
+      debugIndex: 59
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9084\u6709\u4EC0\u9EBC\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 60
+      debugIndex: 60
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9084\u6709\u4F60\u5728\u54ED\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 61
+      debugIndex: 61
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u90A3\u4F60\u70BA\u4EC0\u9EBC\u8981\u95DC\u4E0A\u90A3\u6247\u9580\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 62
+      debugIndex: 62
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u6C92\u6709\u95DC\u9580\uFF01"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 63
+      debugIndex: 63
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9580\u662F\u5F9E\u5916\u9762\u9396\u4E0A\u7684\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 64
+      debugIndex: 64
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4E0D\u53EF\u80FD\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 65
+      debugIndex: 65
+      strings:
+      - Character
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9396\u4F4F\u6211\u7684\u4EBA\uFF0C\u5C31\u662F\u4F60\u3002"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Start
     type: 1
-    textLength: 472
+    textLength: 1300
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3c98611147505514db185de4c8815dac, type: 3}
