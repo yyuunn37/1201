@@ -222,15 +222,75 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - .3
       - 
       - "Event/\u61F7\u9336.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u80CC\u666F\u57163"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u80CC\u666F\u57163.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - "\u80CC\u666F\u57164"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u80CC\u666F\u57164.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - CG2
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - CG2
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - "\u80CC\u666F\u57165"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u80CC\u666F\u57165.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Texture
     type: 1
-    textLength: 174
+    textLength: 227
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3c98611147505514db185de4c8815dac, type: 3}
   - rows:
@@ -491,9 +551,49 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - BGM3
+      - BGM3
+      - Bgm
+      - BGM3.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - BGM4
+      - BGM4
+      - Bgm
+      - BGM4.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - BGM5
+      - BGM5
+      - Bgm
+      - BGM5.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - BGM6
+      - BGM6
+      - Bgm
+      - BGM6.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Sound
     type: 1
-    textLength: 56
+    textLength: 132
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3c98611147505514db185de4c8815dac, type: 3}
   - rows:
